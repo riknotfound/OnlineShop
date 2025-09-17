@@ -1,0 +1,17 @@
+body{
+    background-color: white;
+}
+.grid-3{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.bg-abu{
+    background-color: rgb(187, 187, 187);
+}
+.bg-grey{
+    background-color: rgb(148, 148, 148);
+}
+.mt-10{
+    margin-top: 80px;
+}
